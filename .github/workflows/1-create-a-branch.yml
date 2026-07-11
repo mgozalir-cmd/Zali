@@ -8,6 +8,7 @@ name: Step 1, Create a branch
 on:
   workflow_dispatch:
   create:
+  [![Step 1, Create a branch](https://github.com/mgozalir-cmd/Zali/actions/workflows/1-create-a-branch.yml/badge.svg?event=check_run)](https://github.com/mgozalir-cmd/Zali/actions/workflows/1-create-a-branch.yml)
 
 # Reference: https://docs.github.com/en/actions/security-guides/automatic-token-authentication
 permissions:
